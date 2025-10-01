@@ -1,0 +1,15 @@
+# SO / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node (por si luego agregas tooling)
+node_modules/
+dist/
+build/
+
+# Archivos de diseño fuente (si existieran)
+*.psd
+*.ai
+*.sketch
